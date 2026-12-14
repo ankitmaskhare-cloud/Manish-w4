@@ -13,7 +13,7 @@ from telebot.types import MessageEntity
 # ═════════════════════════════════════════════
 # CONFIG
 # ═════════════════════════════════════════════
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9010876911:AAHgqBnfBl-xWg1mlscyMjkRHCysvbskxdo")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9130474520:AAGfBAj2_T46dvo1mE_Em0RySwmRVKiAH58")
 ADMIN_IDS = [8498419947, 7110890463]
 API_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
